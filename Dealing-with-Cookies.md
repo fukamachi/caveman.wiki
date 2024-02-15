@@ -4,7 +4,9 @@ There are multiple ways to set cookies with caveman2.
 
 See `ningle:*response*`
 
-## Using `response-set-cookies` which is part of the response struct
+## Using `response-set-cookies`
+
+`response-set-cookies` is part of the response struct.
 
 ```lisp
 (setf (lack.response:response-set-cookies ningle:*response*)
